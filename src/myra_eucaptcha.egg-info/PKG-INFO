@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: myra-eucaptcha
-Version: 0.1.0
+Version: 0.1.1
 Summary: EU captcha protects your website/API against abuse like form spam and credential stuffing
 Author-email: Myra Security GmbH <info@myrasecurity.com>
 License: Copyright 2026 Myra Security GmbH

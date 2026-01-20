@@ -6,7 +6,7 @@ See LICENSE for license.
 
 from dataclasses import dataclass
 
-@dataclass(slots=True)
+@dataclass
 class MyraEuCaptchaClientConfig:
     """Main Python binding Configuration for Myra EU Captcha.
 
